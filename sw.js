@@ -1,7 +1,7 @@
 // Budget Breather offline support: the app keeps opening without a connection.
 // Pages: try the network first, fall back to the saved copy. App files (they never change once built): saved copy first.
 // Anything on another site (like your account server) is never touched or stored.
-const CACHE = "bb-v2.2.0-2026-12-16b";
+const CACHE = "bb-v2.2.0-2026-12-16c";
 const START = ["/", "/manifest.webmanifest", "/icon.svg", "/icon-192.png", "/favicon-32.png"];
 
 self.addEventListener("install", (e) => {
