@@ -5,8 +5,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f6f7f9",
-  "theme_color": "#3b3bdb",
+  "background_color": "#f6f5fc",
+  "theme_color": "#5b3fd6",
   "lang": "en-CA",
   "categories": ["finance", "productivity"],
   "icons": [
